@@ -1,0 +1,26 @@
+[
+  {
+    "id": "bharat-aisoc",
+    "title": "Bharat AI-SoC Student Challenge",
+    "date": "January–March, 2026",
+    "badge": "Top 50 Nationally",
+    "stat": "1,200+ Teams",
+    "color": "#F59E0B",
+    "description": "Selected among the Top 50 teams nationally out of more than 1,200 participating teams across India. Represented K.S. Rangasamy College of Technology in this prestigious national-level VLSI and AI SoC design challenge.",
+    "fullDescription": "The Bharat AI-SoC Student Challenge is a nationally recognized semiconductor design competition focused on AI inference hardware architectures. Our team designed a complete AI inference SoC architecture that incorporated dedicated hardware for edge AI processing. The challenge evaluated teams on architecture innovation, hardware efficiency, and real-world applicability of the proposed SoC design.",
+    "bullets": [
+      "Dedicated MAC Array for AI inference acceleration",
+      "On-Chip SRAM Architecture for low-latency data access",
+      "Edge AI Processing Concepts for power-efficient inference",
+      "Hardware Acceleration Techniques for neural network layers",
+      "Complete SoC memory hierarchy design",
+      "Integration of processing elements with on-chip interconnect"
+    ],
+    "timeline": [
+      { "phase": "Problem Statement", "desc": "Received AI SoC architecture challenge" },
+      { "phase": "Architecture Design", "desc": "Designed MAC array and memory hierarchy" },
+      { "phase": "Verification", "desc": "Functional verification of SoC components" },
+      { "phase": "Selection", "desc": "Selected in Top 50 nationally" }
+    ]
+  }
+]

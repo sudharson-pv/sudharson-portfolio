@@ -1,0 +1,73 @@
+[
+  {
+    "id": "spi-led-matrix",
+    "title": "SPI-Controlled 8×8 LED Matrix Controller",
+    "subtitle": "Hardware Design",
+    "description": "Implemented an SPI slave controller and display-driver FSM in Verilog and deployed the design on Basys-3 FPGA with real-time pattern rendering at 60 FPS. Achieved zero SPI decode errors across CPOL/CPHA modes.",
+    "fullDescription": "This project implements a complete SPI slave controller interfaced with an 8×8 LED matrix display driver using Verilog HDL on Basys-3 FPGA. The design includes a robust FSM-based display driver capable of rendering real-time patterns at 60 FPS. The SPI controller supports all four CPOL/CPHA mode combinations with zero decode errors across extensive verification. Functional simulation was performed using ModelSim and the design was successfully validated on FPGA hardware.",
+    "tags": ["Verilog HDL", "Vivado", "Basys-3 FPGA"],
+    "features": [
+      "SPI Slave Controller Design",
+      "Display Driver FSM",
+      "ModelSim Verification",
+      "FPGA Hardware Validation",
+      "Zero SPI Decode Errors across CPOL/CPHA modes",
+      "60 FPS Real-Time Rendering"
+    ],
+    "color": "#00FFFF",
+    "thumbnail": "/projects/spi-led-matrix/thumbnail.png",
+    "report": "/projects/spi-led-matrix/report.pdf",
+    "screenshots": [
+      "/projects/spi-led-matrix/screenshot1.png",
+      "/projects/spi-led-matrix/screenshot2.png"
+    ],
+    "fallbackImage": "https://images.unsplash.com/photo-1518770660439-4636190af475?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1200"
+  },
+  {
+    "id": "i2c-rtl-design",
+    "title": "I2C Protocol RTL Design & Verification",
+    "subtitle": "Protocol RTL Design",
+    "description": "Designed a full-duplex I2C Master/Slave controller supporting Standard Mode (100 kHz) and Fast Mode (400 kHz). Synthesized using Cadence Genus and achieved timing closure at 50 MHz.",
+    "fullDescription": "A complete I2C protocol RTL implementation in SystemVerilog featuring both Master and Slave controllers. The design supports Standard Mode (100 kHz) and Fast Mode (400 kHz) operation. A comprehensive self-checking testbench achieves 98% code coverage. The RTL was synthesized using Cadence Genus, with full Synopsys Verdi waveform debug flow and timing closure achieved at 50 MHz. Gate-level netlists were generated and timing reports analyzed for setup/hold margin verification.",
+    "tags": ["SystemVerilog", "Synopsys VCS", "Synopsys Verdi", "Cadence Genus"],
+    "features": [
+      "SystemVerilog RTL Design",
+      "Self-Checking Testbench",
+      "98% Code Coverage",
+      "Synopsys Verdi Debug Flow",
+      "Synthesized using Cadence Genus",
+      "Achieved timing closure at 50 MHz"
+    ],
+    "color": "#8B5CF6",
+    "thumbnail": "/projects/i2c-rtl-design/thumbnail.png",
+    "report": "/projects/i2c-rtl-design/report.pdf",
+    "screenshots": [
+      "/projects/i2c-rtl-design/screenshot1.png",
+      "/projects/i2c-rtl-design/screenshot2.png"
+    ],
+    "fallbackImage": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1200"
+  },
+  {
+    "id": "cnn-pynq-z2",
+    "title": "Hardware-Accelerated CNN on PYNQ-Z2 FPGA",
+    "subtitle": "AI Hardware Acceleration on FPGA",
+    "description": "Designed a pipelined CNN inference accelerator targeting the Zynq-7020 SoC platform. Achieved 3.2× throughput improvement with 97.1% MNIST hardware accuracy.",
+    "fullDescription": "A pipelined CNN inference accelerator designed for the PYNQ-Z2 (Zynq-7020 SoC) FPGA platform using Vivado HLS. The architecture features an AXI4-Lite interface for PS-PL communication, DSP-optimized convolutional layers, and pipelined execution achieving 3.2× throughput improvement over software baseline. Hardware accuracy on MNIST dataset reached 97.1% at 100 MHz timing closure. Python-based control via the PYNQ framework enables seamless inference deployment.",
+    "tags": ["Vivado HLS", "PYNQ-Z2", "Verilog", "Python"],
+    "features": [
+      "FPGA-Based CNN Acceleration",
+      "AXI4-Lite Interface",
+      "3.2× Throughput Improvement",
+      "97.1% MNIST Hardware Accuracy",
+      "DSP Optimization",
+      "Timing Closure at 100 MHz"
+    ],
+    "color": "#3B82F6",
+    "thumbnail": "/projects/cnn-pynq-z2/thumbnail.png",
+    "screenshots": [
+      "/projects/cnn-pynq-z2/screenshot1.png",
+      "/projects/cnn-pynq-z2/screenshot2.png"
+    ],
+    "fallbackImage": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1200"
+  }
+]

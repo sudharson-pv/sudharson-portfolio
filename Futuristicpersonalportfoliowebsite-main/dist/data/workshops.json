@@ -1,0 +1,60 @@
+[
+  {
+    "id": "riscv-symposium",
+    "title": "Digital India RISC-V Symposium 2025",
+    "organizer": "IIT Madras Research Park",
+    "date": "2025",
+    "duration": "1 Day",
+    "type": "Symposium",
+    "color": "#00FFFF",
+    "description": "Participated in the Digital India RISC-V Symposium 2025 organized by IIT Madras Research Park. The event brought together semiconductor professionals, researchers, and students to discuss RISC-V architecture advancements, open-source chip design, and India's semiconductor ecosystem growth.",
+    "topics": [
+      "RISC-V ISA Architecture and Extensions",
+      "Open-Source EDA Tool Ecosystem",
+      "India Semiconductor Mission (ISM)",
+      "RISC-V SoC Design Methodologies",
+      "Next-Generation Processor Technologies",
+      "Academic and Industry Collaboration"
+    ],
+    "certificate": "/certificates/riscv-symposium.pdf",
+    "hasCertificate": true
+  },
+  {
+    "id": "vlsi-test",
+    "title": "VLSI Test Workshop",
+    "organizer": "PSG College of Technology",
+    "date": "2024",
+    "duration": "2 Days",
+    "type": "Workshop",
+    "color": "#8B5CF6",
+    "description": "Participated in a comprehensive VLSI Test Workshop at PSG College of Technology. The workshop covered fundamental and advanced topics in digital IC testing, fault modeling, and Design for Testability (DFT) methodologies used in modern semiconductor manufacturing.",
+    "topics": [
+      "Fault Modeling: Stuck-at, Transition Faults",
+      "Automatic Test Pattern Generation (ATPG)",
+      "Design for Testability (DFT) Techniques",
+      "Scan Chain Insertion and JTAG",
+      "Built-In Self-Test (BIST) Architecture",
+      "IC Testing Methodologies"
+    ],
+    "hasCertificate": false
+  },
+  {
+    "id": "ai-ml-workshop",
+    "title": "Artificial Intelligence & Machine Learning Workshop",
+    "organizer": "Technical Event",
+    "date": "2024",
+    "duration": "1 Day",
+    "type": "Workshop",
+    "color": "#3B82F6",
+    "description": "Attended an Artificial Intelligence and Machine Learning workshop focusing on foundational AI/ML concepts and their applications in embedded systems and hardware acceleration — directly relevant to hardware-accelerated AI inference on FPGAs.",
+    "topics": [
+      "Neural Network Fundamentals",
+      "Convolutional Neural Networks (CNN)",
+      "Edge AI and Embedded Inference",
+      "Hardware Acceleration for AI",
+      "Python for AI/ML Applications",
+      "AI Model Optimization Techniques"
+    ],
+    "hasCertificate": false
+  }
+]

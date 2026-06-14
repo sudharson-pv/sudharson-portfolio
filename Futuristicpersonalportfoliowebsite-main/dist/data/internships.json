@@ -1,0 +1,54 @@
+[
+  {
+    "id": "1",
+    "title": "RTL Synthesis & STA Intern",
+    "company": "VLSI Mentors",
+    "duration": "Dec 2025 – Jan 2026",
+    "color": "#8B5CF6",
+    "type": "Industry Internship",
+    "description": "Completed intensive internship training on RTL Synthesis and Static Timing Analysis at VLSI Mentors. Worked on I2C protocol RTL design, synthesis flow, and industry-standard digital implementation methodologies.",
+    "responsibilities": [
+      "RTL Synthesis using Synopsys Design Compiler and Cadence Genus",
+      "Static Timing Analysis (STA) for setup and hold verification",
+      "I2C Protocol RTL Design and implementation",
+      "Gate-Level Netlist Generation and optimization",
+      "Timing Report Analysis and constraint refinement",
+      "Industry-standard digital implementation flow execution",
+      "Professional VLSI design methodology training"
+    ],
+    "tools": [
+      "Synopsys Design Compiler",
+      "Cadence Genus",
+      "Linux",
+      "Verilog HDL",
+      "SDC Constraints"
+    ],
+    "file": "rtl-synthesis-sta-intern.pdf"
+  },
+  {
+    "id": "2",
+    "title": "Embedded System Developer Virtual Intern",
+    "company": "Microchip Technology | AICTE EduSkills",
+    "duration": "Apr 2025 – Jun 2025",
+    "color": "#3B82F6",
+    "type": "Virtual Internship",
+    "description": "Completed a 10-week virtual internship program on Embedded System Development through AICTE EduSkills in collaboration with Microchip Technology. Gained hands-on knowledge in embedded system design and hardware-software interfacing.",
+    "responsibilities": [
+      "Embedded system fundamentals and architecture study",
+      "Hardware-software interfacing techniques",
+      "Microcontroller programming with C",
+      "Real-time embedded system design principles",
+      "Embedded application development",
+      "Peripheral driver development",
+      "Microchip development tool ecosystem"
+    ],
+    "tools": [
+      "Microchip Studio",
+      "C Programming",
+      "MPLAB X IDE",
+      "PIC Microcontrollers",
+      "AVR Architecture"
+    ],
+    "file": "microchip-virtual-internship.pdf"
+  }
+]

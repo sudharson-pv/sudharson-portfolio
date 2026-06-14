@@ -1,0 +1,20 @@
+[2m10:47:19 pm[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [33mwarning: [33mDuplicate key "display" in object literal[33m
+163|                  border: "1px solid rgba(0,255,255,0.2)", borderRadius: "12px", padding: "14px",
+164|                  fontFamily: "'Inter', sans-serif", fontSize: "14px", fontWeight: 600, color: "#00FFFF",
+165|                  cursor: "pointer", textDecoration: "none", marginTop: "16px", display: "block", textAlign: "center"
+   |                                                                                ^
+166|                }}>
+167|                
+[39m
+  Plugin: [35mvite:esbuild[39m
+  File: [36mD:/profit web/Futuristicpersonalportfoliowebsite-main/Futuristicpersonalportfoliowebsite-main/src/app/components/Resume.tsx[39m
+[2m10:47:25 pm[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [33mwarning: [33mDuplicate key "display" in object literal[33m
+163|                  border: "1px solid rgba(0,255,255,0.2)", borderRadius: "12px", padding: "14px",
+164|                  fontFamily: "'Inter', sans-serif", fontSize: "14px", fontWeight: 600, color: "#00FFFF",
+165|                  cursor: "pointer", textDecoration: "none", marginTop: "16px", display: "block", textAlign: "center"
+   |                                                                                ^
+166|                }}>
+167|                
+[39m
+  Plugin: [35mvite:esbuild[39m
+  File: [36mD:/profit web/Futuristicpersonalportfoliowebsite-main/Futuristicpersonalportfoliowebsite-main/src/app/components/Resume.tsx[39m

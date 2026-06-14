@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1",
+    "title": "Physical Design with STA",
+    "issuer": "NPTEL",
+    "issuerLogo": "NPTEL",
+    "score": "53%",
+    "date": "2023",
+    "color": "#10B981",
+    "description": "Comprehensive NPTEL course covering Physical Design and Static Timing Analysis (STA) in the context of modern VLSI design flows. Topics included floorplanning, placement, routing, clock tree synthesis, and timing analysis using industry-standard methodologies.",
+    "topics": ["Physical Design Flow", "Static Timing Analysis", "Clock Tree Synthesis", "Floorplanning & Placement", "Timing Constraints & SDC", "Routing & DRC"],
+    "file": "physical-design-sta.pdf"
+  },
+  {
+    "id": "2",
+    "title": "Digital Application Fundamentals (STEM)",
+    "issuer": "FutureSkills Prime / NASSCOM",
+    "issuerLogo": "NASSCOM",
+    "grade": "Gold",
+    "date": "2024",
+    "color": "#F59E0B",
+    "description": "Gold category certification from FutureSkills Prime (NASSCOM) covering digital application fundamentals in STEM domains. This certification validates foundational knowledge in digital technologies essential for modern engineering careers.",
+    "topics": ["Digital Technology Fundamentals", "STEM Applications", "Digital Transformation", "Computing Basics", "Technology Ecosystem", "Industry 4.0 Concepts"],
+    "file": "digital-application-fundamentals.pdf"
+  },
+  {
+    "id": "3",
+    "title": "Digital India RISC-V Symposium 2025",
+    "issuer": "IIT Madras Research Park",
+    "issuerLogo": "IIT Madras",
+    "date": "2025",
+    "color": "#00FFFF",
+    "description": "Participation certificate from the Digital India RISC-V Symposium 2025 organized by IIT Madras Research Park. The symposium focused on RISC-V architecture advancements, open-source chip design, and India's growing semiconductor ecosystem.",
+    "topics": ["RISC-V ISA", "Open-Source Chip Design", "India Semiconductor Ecosystem", "Processor Architecture", "Open EDA Tools"],
+    "file": "riscv-symposium.pdf"
+  }
+]

@@ -1,0 +1,103 @@
+[
+  {
+    "id": "spi-led-matrix",
+    "title": "SPI-Controlled 8×8 LED Matrix Controller",
+    "subtitle": "Hardware Design",
+    "description": "Implemented SPI slave controller and display-driver FSM in Verilog.",
+    "tags": ["Verilog", "Vivado", "Basys-3 FPGA"],
+    "features": [],
+    "sections": [
+      {
+        "title": "Overview",
+        "content": "Implemented a complete SPI slave controller interfaced with an 8×8 LED matrix display driver using Verilog HDL on Basys-3 FPGA. The design includes a robust FSM-based display driver capable of rendering real-time patterns at 60 FPS."
+      },
+      {
+        "title": "Architecture",
+        "content": "• Real-time LED pattern rendering\n• 60 FPS refresh\n• Basys-3 FPGA deployment\n• SPI protocol implementation\n• RTL simulation and verification"
+      },
+      {
+        "title": "Results",
+        "content": "The SPI controller supports all four CPOL/CPHA mode combinations with zero decode errors across extensive verification. Functional simulation was performed using ModelSim and the design was successfully validated on FPGA hardware."
+      }
+    ],
+    "color": "#00FFFF",
+    "thumbnail": "/projects/spi-led-matrix/thumbnail.png",
+    "report": "/projects/spi-led-matrix/report.pdf",
+    "github": "https://github.com/Sudharson/spi-led-matrix",
+    "screenshots": [
+      "/projects/spi-led-matrix/screenshot1.png",
+      "/projects/spi-led-matrix/screenshot2.png"
+    ],
+    "fallbackImage": "https://images.unsplash.com/photo-1518770660439-4636190af475?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1200"
+  },
+  {
+    "id": "i2c-rtl-design",
+    "title": "I2C Protocol RTL Design & Verification",
+    "subtitle": "Protocol RTL Design",
+    "description": "Designed a full-duplex I2C Master/Slave controller supporting Standard Mode and Fast Mode.",
+    "tags": ["SystemVerilog", "Synopsys VCS", "Synopsys Verdi", "Cadence Genus"],
+    "features": [],
+    "sections": [
+      {
+        "title": "Overview",
+        "content": "A complete I2C protocol RTL implementation in SystemVerilog featuring both Master and Slave controllers. The design supports Standard Mode (100 kHz) and Fast Mode (400 kHz) operation."
+      },
+      {
+        "title": "Architecture",
+        "content": "• I2C Master/Slave Design\n• RTL Verification\n• Functional Simulation\n• Synthesis Flow\n• Timing Analysis"
+      },
+      {
+        "title": "Verification Results",
+        "content": "A comprehensive self-checking testbench achieves 98% code coverage. Full Synopsys Verdi waveform debug flow was utilized to verify functionality."
+      },
+      {
+        "title": "Synthesis Results",
+        "content": "The RTL was synthesized using Cadence Genus, achieving timing closure at 50 MHz. Gate-level netlists were generated and timing reports analyzed for setup/hold margin verification."
+      }
+    ],
+    "color": "#8B5CF6",
+    "thumbnail": "/projects/i2c-rtl-design/thumbnail.png",
+    "report": "/projects/i2c-rtl-design/report.pdf",
+    "github": "https://github.com/Sudharson/i2c-rtl-design",
+    "screenshots": [
+      "/projects/i2c-rtl-design/screenshot1.png",
+      "/projects/i2c-rtl-design/screenshot2.png"
+    ],
+    "fallbackImage": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1200"
+  },
+  {
+    "id": "cnn-pynq-z2",
+    "title": "Hardware-Accelerated CNN on PYNQ-Z2 FPGA",
+    "subtitle": "AI Hardware Acceleration on FPGA",
+    "description": "Designed a pipelined CNN inference accelerator targeting the Zynq-7020 SoC platform.",
+    "tags": ["Vivado HLS", "PYNQ-Z2", "Verilog", "Python"],
+    "features": [],
+    "sections": [
+      {
+        "title": "Overview",
+        "content": "A pipelined CNN inference accelerator designed for the PYNQ-Z2 (Zynq-7020 SoC) FPGA platform using Vivado HLS. Python-based control via the PYNQ framework enables seamless inference deployment."
+      },
+      {
+        "title": "Architecture",
+        "content": "• CNN Inference Accelerator\n• AXI Interface\n• FPGA Deployment\n• Throughput Optimization\n• Hardware Validation"
+      },
+      {
+        "title": "Block Diagram",
+        "content": "The architecture features an AXI4-Lite interface for PS-PL communication, DSP-optimized convolutional layers, and pipelined execution."
+      },
+      {
+        "title": "Performance Metrics",
+        "content": "Achieved 3.2× throughput improvement over software baseline. Hardware accuracy on MNIST dataset reached 97.1% at 100 MHz timing closure."
+      }
+    ],
+    "color": "#3B82F6",
+    "thumbnail": "/projects/cnn-pynq-z2/thumbnail.png",
+    "report": "/projects/cnn-pynq-z2/report.pdf",
+    "github": "https://github.com/Sudharson/cnn-pynq-z2",
+    "screenshots": [
+      "/projects/cnn-pynq-z2/screenshot1.png",
+      "/projects/cnn-pynq-z2/screenshot2.png"
+    ],
+    "fallbackImage": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1200"
+  }
+]
